@@ -15,7 +15,7 @@ activities are going to be done during this first week (from 30 of May to 03 of 
 - [ ] Implement algorithm 16.2 from \[1\];
 - [ ] Test solver on EQP problems
 - [ ] Implement preconditioners and compare performance
-- [ ] Add capability to deal with trust-region constraints (Using Stihaug approach described on p.171-172 from \[1\])
+- [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\])
 
 
 
