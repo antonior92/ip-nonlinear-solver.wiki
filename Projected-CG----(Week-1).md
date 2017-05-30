@@ -11,7 +11,7 @@ activities are going to be done during this first week (from 30 of May to 03 of 
 
 - [ ] Theoretical revision;
 - [ ] Blog post about the method;
-- [ ] Implement EQP based of direct factorization of KKT equation (for comparison purpose);
+- [ ] Implement EQP based on direct factorization of KKT equation (for comparison purpose);
 - [ ] Implement algorithm 16.2 from \[1\];
 - [ ] Test solver on EQP problems
 - [ ] Implement preconditioners and compare performance
