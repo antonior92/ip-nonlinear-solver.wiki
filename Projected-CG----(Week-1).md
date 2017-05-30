@@ -12,9 +12,9 @@ activities are going to be done during this first week (from 30 of May to 03 of 
 - [ ] Theoretical revision;
 - [ ] Blog post about the method;
 - [x] Implement EQP based on direct factorization of KKT equation (for comparison purpose);
+- [ ] Implement null-space and other needed projection by the method
 - [ ] Implement algorithm 16.2 from \[1\];
-- [ ] Test solver on EQP problems
-- [ ] Implement preconditioners and compare performance
+- [ ] Test solver on EQP problems from CUTE
 - [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\])
 
 
