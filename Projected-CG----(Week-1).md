@@ -73,3 +73,10 @@ Response
 
 [1]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
 [2]: https://pdfs.semanticscholar.org/d959/8c935921efb5c4459fd6c55cf501cd578b45.pdf
+
+
+------------------
+
+Questions from Matt
+---------------------
+None at this time : ) I like this presentation format.
