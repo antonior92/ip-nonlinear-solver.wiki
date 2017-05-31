@@ -9,17 +9,22 @@ the conjugate gradient method with a few modifications to take into account the 
 The implementation will be based on Section 16.3 from Nocedal and Wrigth book \[1\]. The following
 activities are going to be done during this first week (from 30 of May to 03 of June)
 
-- [ ] Theoretical revision;
-- [ ] Blog post about the method;
+- **Theoretical revision**
+- [x] Read sections 16.1-16.4 from Nocedal and Wrigth book \[1\].
+- [ ] Read paper about EQP problems \[2\];
+- [ ] Write blog post about the method;
+- **Implementation**
 - [x] Implement EQP based on direct factorization of KKT equation (for comparison purpose);
 - [x] Implement *normal equation approach* to find projection matrix (described on \[1\] p.462);
 - [ ] Implement *augmented system approach* to find projection matrix (described on \[1\] p.463);
 - [x] Implement algorithm 16.2 from \[1\];
-- [ ] Test solver on EQP problems from CUTE
-- [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\])
+- [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
+- **Testing**
+- [ ] Test solver on EQP problems from CUTE in the same problems used in \[2\].
+
 
 
 
 \[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
-
+\[2\]&nbsp;&nbsp;&nbsp; Gould, Nicholas IM, Mary E. Hribar, and Jorge Nocedal. "On the solution of equality constrained quadratic programming problems arising in optimization." SIAM Journal on Scientific Computing 23.4 (2001): 1376-1395.
 [1]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
