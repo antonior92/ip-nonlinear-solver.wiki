@@ -80,3 +80,7 @@ Response
 Questions from Matt
 ---------------------
 None at this time : ) I like this presentation format.
+
+Regarding normal equation approach vs augmented system approach: if it is anything like IP methods for linear programming, then although the augmented system is larger, it can be an easier system to solve in special cases. However for the IP LP solver, the system was solved directly and the advantage of the augmented system had to do with avoiding fill-ins, so that may not be relevant for an iterative solver. 
+
+So all I really have to suggest is do some preliminary tests as you plan, pick a default, and leave the other one in as an option. I don't think we have to think about it terribly carefully right now. 
