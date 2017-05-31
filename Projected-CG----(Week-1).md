@@ -58,7 +58,7 @@ Response
 
 2 - *I have just finished implementing the three aproaches : direct factorization, ``projected_cg`` with **normal equation approach** and with **augmented system approach**. I will try to do some comparison between them. It is worth noticed, however, that in \[2\] the authors point out benefits in using the  **augmented system approach**. But it is not clear to me neither how cheaper is to factorize the augmented system than it is to factorize the KKT matrix itself. I think some numerical test may help us to find out.*
 
-4 - *I just implement that on my last commit. My idea was to compare **normal equation approach** with **augmented system approach** to see how they perform on some test problems.*
+4 - *I just implement that on my last commit. My idea was to compare **normal equation approach** with **augmented system approach** to see how they perform on some test problems. The **normal equation approach** is, however, dependent on scikit.sparse.*
 
 5 - *I did a simple approach using direct factorization in the method ``eqp_kktfact`` and I think it will be useful for comparison purposes. Nevertheless I don't think we will be able to use it as a substep for the nonlinear solver, since there isn't (at least I don't know of) a easy way to add the trust-region constraints to the problem.*
 
