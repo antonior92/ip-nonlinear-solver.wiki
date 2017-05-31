@@ -52,8 +52,7 @@ At the moment it is not very clear to me which methods are going to be used in t
 
 --------------
 
-Response
---------
+### Response
 
 *So far I have implemented three main functions, ``eqp_kktfact``, ``projections`` and ``projected_cg``.*
 - *The method ``eqp_kktfact``  solves the EQP problem by the direct factorization of the KKT matrix. It will not be used by the nonlinear trust-region solver and was implemented for comparison purposes.*
@@ -67,6 +66,19 @@ Response
 4 - *I just implement that on my last commit. My idea was to compare **normal equation approach** with **augmented system approach** to see how they perform on some test problems. 
 
 5 - *I did a simple approach using direct factorization in the method ``eqp_kktfact`` and I think it will be useful for comparison purposes. Nevertheless I don't think we will be able to use it as a substep for the nonlinear solver, since there isn't (at least I don't know of) a easy way to add the trust-region constraints to the problem.*
+
+
+### From Nikolay
+
+1. I got your point about necessity to account trust-regions constraints. From [this](https://www.mathworks.com/help/optim/ug/constrained-nonlinear-optimization-algorithms.html#brnpd5f) description I got an impression that a direct solution of the KKT system *might* also be used in some variations of the full non-linear algorithm.
+2. After comparison between normal equation and augmented system approaches we can decide whether it is worth it to provide CHOLMOD option (via sksparse or try to add an implementation to scipy).
+3. As for the "iterative refinement" --- I think until you will really feel the need to implement it (by seeing some poor results) perhaps it is not very necessary at that point. 
+
+So I see the plan perhaps as follows:
+
+1. Implement tests from CUTE (at least some of them).
+2. Understand the difference between the two approaches and determine what will be used in the final solver using those tests.
+3. Move on to the main solver, returning back to improve EQP part as necessary. I guess Matt said a similar thing.
 
 ------------------
 
