@@ -24,6 +24,12 @@ activities are going to be done during this first week (from 30 of May to 03 of 
 - [ ] Test solver on EQP problems from CUTE in the same problems used in \[2\].
 
 
+\[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
+
+\[2\]&nbsp;&nbsp;&nbsp; [Gould, Nicholas IM, Mary E. Hribar, and Jorge Nocedal. "On the solution of equality constrained quadratic programming problems arising in optimization." SIAM Journal on Scientific Computing 23.4 (2001): 1376-1395.][2]
+
+[1]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
+[2]: https://pdfs.semanticscholar.org/d959/8c935921efb5c4459fd6c55cf501cd578b45.pdf
 
 ------------------
 
@@ -61,19 +67,6 @@ Response
 4 - *I just implement that on my last commit. My idea was to compare **normal equation approach** with **augmented system approach** to see how they perform on some test problems. 
 
 5 - *I did a simple approach using direct factorization in the method ``eqp_kktfact`` and I think it will be useful for comparison purposes. Nevertheless I don't think we will be able to use it as a substep for the nonlinear solver, since there isn't (at least I don't know of) a easy way to add the trust-region constraints to the problem.*
-
--------------
-
-
-
-
-\[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
-
-\[2\]&nbsp;&nbsp;&nbsp; [Gould, Nicholas IM, Mary E. Hribar, and Jorge Nocedal. "On the solution of equality constrained quadratic programming problems arising in optimization." SIAM Journal on Scientific Computing 23.4 (2001): 1376-1395.][2]
-
-[1]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
-[2]: https://pdfs.semanticscholar.org/d959/8c935921efb5c4459fd6c55cf501cd578b45.pdf
-
 
 ------------------
 
