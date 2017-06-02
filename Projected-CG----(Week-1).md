@@ -21,7 +21,7 @@ activities are going to be done during this first week (from 30 of May to 03 of 
 - [x] Implement algorithm 16.2 from \[1\];
 - [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
 - **Testing**
-- [ ] Test solver on EQP problems from CUTE in the same problems used in \[2\].
+- [x] Test solver on EQP problems from CUTE in the same problems used in \[2\].
 
 
 \[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
