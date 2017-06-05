@@ -7,7 +7,7 @@ subject to A x = b
 I intend to implement a solver known as projected conjugate gradient (CG). This method is very similar to
 the conjugate gradient method with a few modifications to take into account the equality constraints.
 The implementation will be based on Section 16.3 from Nocedal and Wrigth book \[1\]. The following
-activities are going to be done during this first week (from 30 of May to 03 of June)
+activities are going to be done during the first two weeks (from 30 of May to 10 of June)
 
 - **Theoretical revision**
 - [x] Read sections 16.1-16.4 from Nocedal and Wrigth book \[1\].
