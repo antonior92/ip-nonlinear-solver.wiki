@@ -11,17 +11,19 @@ activities are going to be done during this first week (from 30 of May to 03 of 
 
 - **Theoretical revision**
 - [x] Read sections 16.1-16.4 from Nocedal and Wrigth book \[1\].
-- [ ] Read paper about EQP problems \[2\];
+- [x] Read paper about EQP problems \[2\];
 - [ ] Write blog post about the method;
 - **Implementation**
 - [x] Implement EQP based on direct factorization of KKT equation (for comparison purpose);
 - [x] Implement *normal equation approach* to find projection matrix (described on \[1\] p.462);
 - [x] Implement *augmented system approach* to find projection matrix (described on \[1\] p.463);
-- [ ] Implement iterative refinement described in \[2\];
+- [ ] Implement projections for dense matrix;
+- [x] Implement iterative refinement described in \[2\];
 - [x] Implement algorithm 16.2 from \[1\];
 - [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
 - **Testing**
 - [x] Test solver on EQP problems from CUTEst.
+- [ ] Test iterative refinements
 
 
 \[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
