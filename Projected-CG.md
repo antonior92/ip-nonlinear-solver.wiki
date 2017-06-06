@@ -22,7 +22,7 @@ The implementation will be based on Section 16.3 from Nocedal and Wrigth book \[
 - [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
 - **Testing**
 - [x] Test solver on EQP problems from CUTEst.
-- [ ] Test iterative refinements
+- [x] Test iterative refinements
 
 
 \[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
