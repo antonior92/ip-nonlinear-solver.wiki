@@ -16,7 +16,7 @@ The implementation will be based on Section 16.3 from Nocedal and Wrigth book \[
 - [x] Implement EQP based on direct factorization of KKT equation (for comparison purpose);
 - [x] Implement *normal equation approach* to find projection matrix (described on \[1\] p.462);
 - [x] Implement *augmented system approach* to find projection matrix (described on \[1\] p.463);
-- [ ] Implement projections for dense matrix;
+- [x] Implement projections for dense matrix;
 - [x] Implement iterative refinement described in \[2\];
 - [x] Implement algorithm 16.2 from \[1\];
 - [x] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
