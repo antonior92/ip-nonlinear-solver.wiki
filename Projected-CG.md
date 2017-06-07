@@ -19,7 +19,7 @@ The implementation will be based on Section 16.3 from Nocedal and Wrigth book \[
 - [ ] Implement projections for dense matrix;
 - [x] Implement iterative refinement described in \[2\];
 - [x] Implement algorithm 16.2 from \[1\];
-- [ ] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
+- [x] Add capability to deal with trust-region constraints (Using Steihaug approach described on p.171-172 from \[1\]);
 - **Testing**
 - [x] Test solver on EQP problems from CUTEst.
 - [x] Test iterative refinements
