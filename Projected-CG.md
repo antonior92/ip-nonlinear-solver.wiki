@@ -11,7 +11,7 @@ The implementation will be based on Section 16.3 from Nocedal and Wrigth book \[
 - **Theoretical revision**
 - [x] Read sections 16.1-16.4 from Nocedal and Wrigth book \[1\].
 - [x] Read paper about EQP problems \[2\];
-- [ ] Write blog post about the method;
+- [x] Write blog post about the method;
 - **Implementation**
 - [x] Implement EQP based on direct factorization of KKT equation (for comparison purpose);
 - [x] Implement *normal equation approach* to find projection matrix (described on \[1\] p.462);
