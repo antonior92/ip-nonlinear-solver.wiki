@@ -22,7 +22,7 @@ subject to:   A x - b = r
 for which ``r`` is chosen such that the problem is feasible. This approach (due to Byrd and Omojokun) solve the problem in two steps: 1. First it choose a suitable ``r`` (*normal step*). 2. And then it solve the above problem for the given ``r`` (*tangential problem*).
 
 A *variation* of the dogleg procedure will be used to find the *normal step* and the previously implemented projected CG will be used after a few modifications (in order to take into account the constraints 
-``lb <= x <= ub``) in order to solve the problem of finding the *tangential step*.
+``lb <= x <= ub``) in order to solve *tangential problem*.
 
 The implementation will be based in \[1\] and \[2\].
 
