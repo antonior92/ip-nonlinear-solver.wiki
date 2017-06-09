@@ -1,0 +1,47 @@
+Along the next week I will implement a solver to the following trust-region QP problem (which is a substep of the main solver):
+
+```
+min 1/2 x.T H x + g.T x
+subject to:   A x - b = 0
+               ||x|| <= delta
+                lb <= x <= ub
+```
+
+Note that the above problem may not have a solution, since the solutions of ``A x - b = 0`` may not satisfy
+the constraints ``||x|| <= delta`` and ``lb <= x <= ub``. And this new to be taken into account.
+
+The approach that the algorithm will take when this happens is to solve the following problem instead:
+
+```
+min 1/2 x.T H x + g.T x
+subject to:   A x - b = r
+               ||x|| <= delta
+                lb <= x <= ub
+```
+
+for which ``r`` is chosen such that the problem is feasible. This approach (due to Byrd andOmojokun) solve the problem in two steps: 1. First it choose a suitable ``r`` (*normal step*). 2. And then it solve the above problem for the given ``r`` (*tangential problem*).
+
+A *variation* of the dogleg procedure will be used to find the *normal step* and the previously implemented projected CG will be used after a few modifications (in order to take into account the constraints 
+``lb <= x <= ub``) in order to solve the problem of finding the *tangential step*.
+
+The implementation will be based on the description from \[1\] and \[2\].
+
+- **Theoretical revision**
+- [x] Read sections 19.1-19.6 from Nocedal and Wrigth book \[1\].
+- [x] Read paper \[2\];
+- [ ] Write blog post about the method.
+- **Implementation**
+- [ ] **Normal step:** Implement dogleg variation described on \[2\] (this variation is significantly different from the dogleg implemented in Scipy).
+- [ ] **Tangential problem:** Modify the conjugate gradient in order to take into account the constraints ``lb <= x <= ub``.
+- [ ] Implement Trust-region QP solver using (normal step) + (tangential step).
+- [ ] Compute least squares lagrange multipliers as described in \[2\].
+- **Testing**
+- [ ] Test normal step.
+- [ ] Test tangential step.
+- [ ] Test QP solver.
+
+\[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
+\[2\]&nbsp;&nbsp;&nbsp; [Byrd, Richard H., Mary E. Hribar, and Jorge Nocedal. "An interior point algorithm for large-scale nonlinear programming." SIAM Journal on Optimization 9.4 (1999): 877-900.][2]
+
+[1]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
+[2]: http://ai2-s2-pdfs.s3.amazonaws.com/0c1c/4bbdd7467c5ba1818b2e7a360e768b067d2c.pdf
