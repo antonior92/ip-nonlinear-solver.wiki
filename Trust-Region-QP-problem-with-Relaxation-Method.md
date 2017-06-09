@@ -8,7 +8,7 @@ subject to:   A x - b = 0
 ```
 
 Note that the above problem may not have a solution, since the solutions of ``A x - b = 0`` may not satisfy
-the constraints ``||x|| <= delta`` and ``lb <= x <= ub``. And this new to be taken into account.
+the constraints ``||x|| <= delta`` and ``lb <= x <= ub``. And this need to be taken into account.
 
 The approach that the algorithm will take when this happens is to solve the following problem instead:
 
