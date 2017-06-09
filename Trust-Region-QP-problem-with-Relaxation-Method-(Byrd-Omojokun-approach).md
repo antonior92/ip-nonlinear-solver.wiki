@@ -24,7 +24,7 @@ for which ``r`` is chosen such that the problem is feasible. This approach (due 
 A *variation* of the dogleg procedure will be used to find the *normal step* and the previously implemented projected CG will be used after a few modifications (in order to take into account the constraints 
 ``lb <= x <= ub``) in order to solve the problem of finding the *tangential step*.
 
-The implementation will be based on the description from \[1\] and \[2\].
+The implementation will be based in \[1\] and \[2\].
 
 - **Theoretical revision**
 - [x] Read sections 19.1-19.6 from Nocedal and Wrigth book \[1\].
