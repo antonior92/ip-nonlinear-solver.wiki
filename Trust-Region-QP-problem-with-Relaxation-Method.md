@@ -60,4 +60,4 @@ subject to: ||x|| < Delta
 
 For which ``A`` is a ``m x n`` matrix for which ``n > m``. I will implement the dogleg method variation described in \[2\] in order to solve this problem. 
 
-**Question for Nikolay**: I believe you have solved similar problems for you nonlinear least-squares solver. Do you think yours implementation could be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation latter.
+**Question for Nikolay**: I believe you have to implement similar subproblem solvers for you nonlinear least-squares solver. Do you think yours implementation could be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation latter.
