@@ -47,10 +47,12 @@ The implementation will be based in \[1\] and \[2\].
 [1]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
 [2]: http://ai2-s2-pdfs.s3.amazonaws.com/0c1c/4bbdd7467c5ba1818b2e7a360e768b067d2c.pdf
 
+Daily Reports
+=============
+Day 1 (12/06/2017)
+-----------------
 
-Day 1 (12/06)
--------------
-
+### Intended Activities
 Today I will be working with the normal step problem. The normal step can be reformulated as the problem:
 ```
 min || A x + b ||^2
@@ -62,5 +64,5 @@ For which ``A`` is a ``m x n`` matrix for which ``n > m``. I will implement the 
 
 **Question for Nikolay**: I believe you may have implemented similar subproblem solvers for you nonlinear least-squares solver. Do you think yours implementation can be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation latter.
 
-### Activity Report
+### Progress Report
 I just finished implementing the modified dogleg. Tomorrow I will start by cleaning up my code and performing further tests. After that I will move on to the tangential problem.
