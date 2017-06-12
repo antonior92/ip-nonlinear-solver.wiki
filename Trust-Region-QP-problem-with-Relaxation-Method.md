@@ -64,5 +64,11 @@ For which ``A`` is a ``m x n`` matrix for which ``n > m``. I will implement the 
 
 **Question for Nikolay**: I believe you may have implemented similar subproblem solvers for you nonlinear least-squares solver. Do you think yours implementation can be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation latter.
 
+**Reply**: I have to admit I'm still behind on the theory (I even decided to clear up some fundamentals). Am I correct that your main source is [2]_, what other references from there do you use? 
+
+As for your question: as far as I understand you are solving a linear least squares problem approximately, i.e. its accurate solution will require several iterations of the proposed dogleg steps (and it's not particular clear whether it will converge at all). What I did was 2 things 1) dogleg iterations in the non-linear solver, but a trust-region was chosen rectangular as well to make the geometry simple 2) accurate solver for linear problems, using different algorithms (one of them is not really suitable for large scale). So I don't see that the two approaches are directly comparable.
+
+What concerns me: implementing dogleg in an intersection of rectangular and spherical regions looks a bit questionable. Have you figured our a robust algorithm to achieve minimization along the dogleg path in this case?
+
 ### Progress Report
 I just finished implementing the modified dogleg. Tomorrow I will start by cleaning up my code and performing further tests. After that I will move on to the tangential problem.
