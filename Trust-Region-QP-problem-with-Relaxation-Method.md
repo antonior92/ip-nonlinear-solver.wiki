@@ -31,7 +31,7 @@ The implementation will be based in \[1\] and \[2\].
 - [x] Read paper \[2\];
 - [ ] Write blog post about the method.
 - **Implementation**
-- [ ] **Normal step:** Implement dogleg variation described on \[2\] (this variation is significantly different from the dogleg implemented in Scipy).
+- [x] **Normal step:** Implement dogleg variation described on \[2\] (this variation is significantly different from the dogleg implemented in Scipy).
 - [ ] **Tangential problem:** Modify the conjugate gradient in order to take into account the constraints ``lb <= x <= ub``.
 - [ ] Implement Trust-region QP solver using (normal step) + (tangential step).
 - [ ] Compute least squares lagrange multipliers as described in \[2\].
@@ -48,8 +48,8 @@ The implementation will be based in \[1\] and \[2\].
 [2]: http://ai2-s2-pdfs.s3.amazonaws.com/0c1c/4bbdd7467c5ba1818b2e7a360e768b067d2c.pdf
 
 
-Day 1
------
+Day 1 (12/06)
+-------------
 
 Today I will be working with the normal step problem. The normal step can be reformulated as the problem:
 ```
@@ -61,3 +61,6 @@ subject to: ||x|| < Delta
 For which ``A`` is a ``m x n`` matrix for which ``n > m``. I will implement the dogleg method variation described in \[2\] in order to solve this problem. 
 
 **Question for Nikolay**: I believe you may have implemented similar subproblem solvers for you nonlinear least-squares solver. Do you think yours implementation can be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation latter.
+
+### Activity Report
+I just finished implementing the modified dogleg. Tomorrow I will start by cleaning up my code and performing further tests. After that I will move on to the tangential problem.
