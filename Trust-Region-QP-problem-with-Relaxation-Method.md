@@ -53,7 +53,7 @@ Day 1
 
 Today I will be working with the normal step problem. The normal step can be reformulated as the problem:
 ```
-min || A x - b ||^2
+min || A x + b ||^2
 subject to: ||x|| < Delta
               lb <= x <= ub
 ```
