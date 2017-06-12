@@ -63,4 +63,17 @@ subject to: ||x|| < Delta
 
 For which ``A`` is a ``m x n`` matrix for which ``n > m``. I implemented a variation of the dogleg described in \[2\] in order to solve this problem. I implemented auxiliary functions that find the intersection between line/sphere and line/rectangular-box that I think it might be useful for the tangential problem as well
 
-**Question for Nikolay**: I believe you may have implemented similar subproblem solvers for you nonlinear least-squares solver. Do you think yours implementation can be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation later.
+- **Question for Nikolay**: I believe you may have implemented similar subproblem solvers for you nonlinear least-squares solver. Do you think yours implementation can be used here? (Remember that ``A`` doesn't have a full column rank) Maybe we can compare the performance of the proposed dogleg with yours implementation later.
+
+    - *I have to admit I'm still behind on the theory (I even decided to clear up some fundamentals). Am   I correct that your main source is \[2\], what other references from there do you use?* 
+
+        - *For this part I am using reference \[2\] together with Nocedal book \[1\]. Chapters 18 and 19 from Nocedal/Wright covers most of the theory behind the implementation and the details are provided in \[2\].*
+
+
+ 
+    - *As for your question: as far as I understand you are solving a linear least squares problem approximately, i.e. its accurate solution will require several iterations of the proposed dogleg steps (and it's not particular clear whether it will converge at all). What I did was 2 things 1) dogleg iterations in the non-linear solver, but a trust-region was chosen rectangular as well to make the geometry simple 2) accurate solver for linear problems, using different algorithms (one of them is not really suitable for large scale). So I don't see that the two approaches are directly comparable.*
+
+        - It was just an idea. If you had implemented something similar as a *substep* of your solver it would be nice to compare it with the one from the original paper. Nevertheless, there is no harm in not doing it and I will move on to the tangential problem.
+
+
+
