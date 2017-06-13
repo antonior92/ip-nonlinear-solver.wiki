@@ -51,7 +51,7 @@ The implementation will be based in \[1\] and \[2\].
 Progress Report
 ===============
 Monday (12 June 2017)
------------------
+---------------------
 
 Today I solved the normal step problem. The normal step can be reformulated as the problem:
 
@@ -76,4 +76,11 @@ For which ``A`` is a ``m x n`` matrix for which ``n > m``. I implemented a varia
         - It was just an idea. If you had implemented something similar as a *substep* of your solver it would be nice to compare it with the one I just implemented. Nevertheless, there is no harm in not doing it and I will move on to the tangential problem.
 
 
+Tuesday (13 June 2017)
+---------------------
 
+### Intended Activities
+
+Today I intend to perform tests on the modified dogleg method, improve its documentation, and clean up the code.
+
+After that, I intend to move on to the *tangential problem*. Which will require me to modify the projected CG method in order to take into account the box constraints ``lb <= x <= ub``.
