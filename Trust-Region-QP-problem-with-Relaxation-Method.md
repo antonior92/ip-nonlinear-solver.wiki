@@ -36,7 +36,7 @@ The implementation will be based in \[1\] and \[2\].
 - [ ] Implement Trust-region QP solver using (normal step) + (tangential step).
 - [ ] Compute least squares lagrange multipliers as described in \[2\].
 - **Testing**
-- [ ] Test normal step.
+- [x] Test normal step.
 - [ ] Test tangential step.
 - [ ] Test QP solver.
 
