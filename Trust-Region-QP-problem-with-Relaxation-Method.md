@@ -80,7 +80,7 @@ Tuesday (13 June 2017)
 
 I have performed tests on the modified dogleg method, corrected a few bugs and improve its documentation.
 
-And started to implement the *tangential problem*. In order to do that I am modifying the projected CG method in order to take into account the box constraints ``lb <= x <= ub``. 
+I also started to implement the *tangential problem*. In order to do that I am modifying the projected CG method in order to take into account the box constraints ``lb <= x <= ub``. 
 
 Wednesday (14 June 2017)
 ------------------------
