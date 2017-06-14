@@ -29,7 +29,6 @@ The implementation will be based in \[1\] and \[2\].
 - **Theoretical revision**
 - [x] Read sections 19.1-19.6 from Nocedal and Wrigth book \[1\].
 - [x] Read paper \[2\];
-- [ ] Write blog post about the method.
 - **Implementation**
 - [x] **Normal step:** Implement dogleg variation described on \[2\] (this variation is significantly different from the dogleg implemented in Scipy).
 - [ ] **Tangential problem:** Modify the conjugate gradient in order to take into account the constraints ``lb <= x <= ub``.
@@ -79,8 +78,6 @@ For which ``A`` is a ``m x n`` matrix for which ``n > m``. I implemented a varia
 Tuesday (13 June 2017)
 ---------------------
 
-### Intended Activities
+I have performed tests on the modified dogleg method, corrected a few bugs and improve its documentation.
 
-Today I intend to perform tests on the modified dogleg method, improve its documentation, and clean up the code.
-
-After that, I intend to move on to the *tangential problem*. Which will require me to modify the projected CG method in order to take into account the box constraints ``lb <= x <= ub``.
+After that, started to implement the *tangential problem*. In order to do that I am modifying the projected CG method in order to take into account the box constraints ``lb <= x <= ub``. I intend to finish the implementation by tomorrow.
