@@ -88,3 +88,8 @@ Wednesday (14 June 2017)
 Today I:
 - [x] Finish the modification of the projected CG method in order to take into account the box constraints ``lb <= x <= ub``. 
 - [x] Design some test and do experiments to the box constrained ``projected CG``.
+
+The inclusion of box constraints is very counter-intuitive since we can enter and leave the feasible region several times. This doesn't happens when considering spherical constraints, for which there are theorems showing that the if a iteractions is infeasible all the subsequent ones will also be.
+
+After several trials I came up with a clean implementation that I think is working well. It is not very easy to design test to this problem, but I did my best and tested most of the behaviours in some small problems. I will see if I manage to run it on large problems latter.
+
