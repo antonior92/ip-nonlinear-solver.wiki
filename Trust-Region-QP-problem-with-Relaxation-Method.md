@@ -89,5 +89,5 @@ Wednesday (14 June 2017)
 
 Today I intend to:
 - [x] Finish the modification of the projected CG method in order to take into account the box constraints ``lb <= x <= ub``. 
-- [ ] Design some test and do experiments to the new method.
-- [ ] Do some time profile (I introduced some functions that have to be executed every iteration, I want to make sure they are not slowing down the projected CG execution).
+- [ ] Design some test and do experiments to the box constrained ``projected CG``.
+- [ ] Time profile (I introduced some functions that have to be executed every iteration, I want to make sure they are not slowing down the projected CG execution).
