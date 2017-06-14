@@ -85,8 +85,6 @@ I also started to implement the *tangential problem*. In order to do that I am m
 Wednesday (14 June 2017)
 ------------------------
 
-### Intended Activities
-
 Today I:
 - [x] Finish the modification of the projected CG method in order to take into account the box constraints ``lb <= x <= ub``. 
 - [x] Design some test and do experiments to the box constrained ``projected CG``.
