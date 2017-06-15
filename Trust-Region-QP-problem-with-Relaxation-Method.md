@@ -92,7 +92,7 @@ The inclusion of box constraints is not very intuitive since we can enter and le
 
 After several trials I came up with a clean implementation that I think is working well. It is not very easy to design test to this problem, but I did my best and tested most of the behaviours in some small problems. I will see if I manage to run it on large problems latter.
 
-** From Nikolay ** 
+**From Nikolay** 
 
 Inclusion of box constraints is not very intuitive indeed. I see that in \[2\] they apply the same ad-hoc truncation approach, so it is not a mistake for sure to follow it. Overall I have an impression that their consideration of "box" constraints is an afterthought, i. e. it is applied one sided to only slack variables and is not supposed to happen very often.
 
