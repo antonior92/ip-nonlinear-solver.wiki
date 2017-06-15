@@ -103,8 +103,11 @@ One sort of reasonable suggestion is to use rectangular trust-regions. Would it 
 Overall I guess the best bet is to follow through with the current algorithm, and try to make it work if any issues arise. I believe there is no new "silver bullet" efficient and elegant algorithm to tackle our subproblems.
 
 - **Antonio:** The combination of box and spherical constraints is a bit messy indeed. I think the authors of the papers find it as well. In p. 885 the state:
-    
-    We have experimented with other forms of trust region, in particular with box-shaped trust regions defined by a ``l_infinity`` but so far the current method (box+spherical) appears to be the most appropriate for our algorithm.
+```     
+We have experimented with other forms of trust region, in particular with box-shaped trust
+regions defined by a ``l_infinity`` but so far the current method (box+spherical) appears 
+to be the most appropriate for our algorithm.
+```
 
 Thursday (15 June 2017)
 -----------------------
