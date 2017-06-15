@@ -92,6 +92,16 @@ The inclusion of box constraints is not very intuitive since we can enter and le
 
 After several trials I came up with a clean implementation that I think is working well. It is not very easy to design test to this problem, but I did my best and tested most of the behaviours in some small problems. I will see if I manage to run it on large problems latter.
 
+** From Nikolay ** 
+
+Inclusion of box constraints is not very intuitive indeed. I see that in \[2\] they apply the same ad-hoc truncation approach, so it is not a mistake for sure to follow it. Overall I have an impression that their consideration of "box" constraints is an afterthought, i. e. it is applied one sided to only slack variables and is not supposed to happen very often.
+
+Overall I feel like that the proposed approach is not ideal algorithmically and a bit messy: there are two quite similar problems --- normal and tangential steps, which are solved by different methods, which are both not particularly elegant (mixture of box and spherical constraints). I understand the reasons though. But it looks like that possibly there is some space for improvements.
+
+One sort of reasonable suggestion is to use rectangular trust-regions. Would it make sense to consider this (they mention this option in the paper as well)? As far as I understand the Steihaug approach won't have this property then, that we can stop iterations after the current iterate leaves the trust-region. So it looks like it won't solve all the issue you mentioned ("we can enter and leave the feasible region several times during the iterations").
+
+Overall I guess the best bet is to follow through with the current algorithm, and try to make it work if any issues arise. I believe there is no new "silver bullet" efficient and elegant algorithm to tackle our subproblems.
+
 Thursday (15 June 2017)
 -----------------------
 
