@@ -95,6 +95,8 @@ After several trials I came up with a clean implementation that I think is worki
 Thursday (15 June 2017)
 -----------------------
 
+### Intended Activities
+
 Today I intend to combine the normal and tangential steps under a common interface.
 
 The idea is to implement a function that receive the parameters of the following QP problem:
