@@ -108,6 +108,7 @@ We have experimented with other forms of trust region, in particular with box-sh
 regions defined by a ``l_infinity`` but so far the current method (box+spherical) appears 
 to be the most appropriate for our algorithm.
 ```
+Beside this downside, I like the algorithm basic idea, particularly the trust-region approach.
 
 Thursday (15 June 2017)
 -----------------------
