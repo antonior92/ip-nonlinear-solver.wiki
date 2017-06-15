@@ -31,9 +31,8 @@ The implementation will be based in \[1\] and \[2\].
 - [x] Read paper \[2\];
 - **Implementation**
 - [x] **Normal step:** Implement dogleg variation described on \[2\] (this variation is significantly different from the dogleg implemented in Scipy).
-- [ ] **Tangential problem:** Modify the conjugate gradient in order to take into account the constraints ``lb <= x <= ub``.
+- [x] **Tangential problem:** Modify the conjugate gradient in order to take into account the constraints ``lb <= x <= ub``.
 - [ ] Implement Trust-region QP solver using (normal step) + (tangential step).
-- [ ] Compute least squares lagrange multipliers as described in \[2\].
 - **Testing**
 - [x] Test normal step.
 - [ ] Test tangential step.
@@ -93,3 +92,16 @@ The inclusion of box constraints is not very intuitive since we can enter and le
 
 After several trials I came up with a clean implementation that I think is working well. It is not very easy to design test to this problem, but I did my best and tested most of the behaviours in some small problems. I will see if I manage to run it on large problems latter.
 
+Thursday (15 June 2017)
+-----------------------
+
+Today I intend to combine the normal and tangential steps under a common interface.
+
+The idea is to implement a function that receive the parameters of the following QP problem:
+```
+min 1/2 x.T H x + g.T x
+subject to:   A x - b = 0
+               ||x|| <= delta
+                lb <= x <= ub
+```
+and return an (approximate) solution to it. Regardless of it being feasible or not.
