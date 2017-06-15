@@ -106,4 +106,4 @@ subject to:   A x - b = 0
                ||x|| <= delta
                 lb <= x <= ub
 ```
-and return an (approximate) solution to it. Regardless of it being feasible or not.
+and return an (approximate) solution to it. Regardless of the problem being feasible or not.
