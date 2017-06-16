@@ -113,11 +113,8 @@ Beside this downside, I like the algorithm basic idea, particularly the trust-re
 Thursday (15 June 2017)
 -----------------------
 
-### Intended Activities
-
-Today I intend to combine the normal and tangential steps under a common interface.
-
-The idea is to implement a function that receive the parameters of the following QP problem:
+I combined the normal and tangential steps under a common interface that
+receives the parameters of the following QP problem:
 ```
 min 1/2 x.T H x + g.T x
 subject to:   A x - b = 0
