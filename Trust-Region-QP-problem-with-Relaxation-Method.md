@@ -131,6 +131,7 @@ Friday (16 June 2017)
 I think it is a good time to refactoring my code. Today I intend to:
 - [x] Split the code into several files;
 - [x] Remove too many blank lines;
+- [x] Punctuate comments;
 - [ ] Improve docstrigs and comments;
 - [ ] Rethink functions signatures;
 - [ ] Do additional tests (specifically for the function ``qp_subproblem``);
