@@ -129,7 +129,7 @@ Friday (16 June 2017)
 ### Intended Activities
 
 I think it is a good time to refactoring my code. Today I intend to:
-- [ ] Split the code in several files;
+- [x] Split the code into several files;
 - [ ] Remove too many blank lines;
 - [ ] Improve docstrigs and comments;
 - [ ] Rethink functions signatures;
