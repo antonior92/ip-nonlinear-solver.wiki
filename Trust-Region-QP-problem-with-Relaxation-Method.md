@@ -36,7 +36,7 @@ The implementation will be based in \[1\] and \[2\].
 - **Testing**
 - [x] Test normal step.
 - [x] Test tangential step.
-- [ ] Test QP solver.
+- [x] Test QP solver.
 
 \[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
 
@@ -132,7 +132,5 @@ I think it is a good time to refactoring my code. Today I intend to:
 - [x] Split the code into several files;
 - [x] Remove too many blank lines;
 - [x] Punctuate comments;
-- [ ] Improve docstrigs and comments;
-- [ ] Rethink functions signatures;
-- [ ] Do additional tests (specifically for the function ``qp_subproblem``);
-
+- [x] Improve docstrigs and comments;
+- [x] Additional tests and more complete doctoring to ``qp_subproblem``.
