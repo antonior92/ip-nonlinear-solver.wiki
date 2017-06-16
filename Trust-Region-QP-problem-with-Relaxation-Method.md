@@ -32,10 +32,10 @@ The implementation will be based in \[1\] and \[2\].
 - **Implementation**
 - [x] **Normal step:** Implement dogleg variation described on \[2\] (this variation is significantly different from the dogleg implemented in Scipy).
 - [x] **Tangential problem:** Modify the conjugate gradient in order to take into account the constraints ``lb <= x <= ub``.
-- [ ] Implement Trust-region QP solver using (normal step) + (tangential step).
+- [x] Implement Trust-region QP solver using (normal step) + (tangential step).
 - **Testing**
 - [x] Test normal step.
-- [ ] Test tangential step.
+- [x] Test tangential step.
 - [ ] Test QP solver.
 
 \[1\]&nbsp;&nbsp;&nbsp;[Nocedal, Jorge, and Stephen J. Wright. "Numerical optimization" Second Edition (2006).][1]
@@ -122,3 +122,16 @@ subject to:   A x - b = 0
                 lb <= x <= ub
 ```
 and return an (approximate) solution to it. Regardless of the problem being feasible or not.
+
+Friday (16 June 2017)
+---------------------
+
+### Intended Activities
+
+I think it is a good time to refactoring my code. Today I intend to:
+- [ ] Split the code in several files;
+- [ ] Remove too many blank lines;
+- [ ] Improve docstrigs and comments;
+- [ ] Rethink functions signatures;
+- [ ] Do additional tests (specifically for the function ``qp_subproblem``);
+
