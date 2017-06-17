@@ -126,11 +126,8 @@ and return an (approximate) solution to it. Regardless of the problem being feas
 Friday (16 June 2017)
 ---------------------
 
-### Intended Activities
-
-I think it is a good time to refactoring my code. Today I intend to:
 - [x] Split the code into several files;
 - [x] Remove too many blank lines;
-- [x] Punctuate comments;
-- [x] Improve docstrigs and comments;
+- [x] Punctuated comments;
+- [x] Improved docstrigs and comments;
 - [x] Additional tests and more complete doctoring to ``qp_subproblem``.
