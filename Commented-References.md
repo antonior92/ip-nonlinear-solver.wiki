@@ -10,22 +10,26 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Preliminary paper describing the method and its framework. Contains a global analysis of the algorithm.*
 
+\[4\] &nbsp;&nbsp;&nbsp; [Byrd, Richard H., Guanghui Liu, and Jorge Nocedal. "On the local behavior of an interior point method for nonlinear programming." Numerical analysis 1997 (1997): 37-56.][4]
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Describe the local behaviour of the algorithm and gives sufficient conditions to obtain superlunar convergence.*
 
 
-\[4\]&nbsp;&nbsp;&nbsp; [Gould, Nicholas IM, Mary E. Hribar, and Jorge Nocedal. "On the solution of equality constrained quadratic programming problems arising in optimization." SIAM Journal on Scientific Computing 23.4 (2001): 1376-1395.][4]
+
+\[5\]&nbsp;&nbsp;&nbsp; [Gould, Nicholas IM, Mary E. Hribar, and Jorge Nocedal. "On the solution of equality constrained quadratic programming problems arising in optimization." SIAM Journal on Scientific Computing 23.4 (2001): 1376-1395.][5]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing techniques to cope with roundoff errors that results from solving equality-constrained programming (EQP) problems using the projected CG method. The projected CG method is an important substep of the method being implemented and this corrections are important to the behaviour of the interior-point method as a hole. I have written a blog post about this ([link](https://antonior92.github.io/posts/2017/05/projected-CG/)).*
 
 
-\[5\]&nbsp;&nbsp;&nbsp; [Byrd, Richard, Jorge Nocedal, and Richard Waltz. "Knitro: An Integrated Package for Nonlinear Optimization." Large-scale nonlinear optimization (2006): 35-59.][5]
+\[6\]&nbsp;&nbsp;&nbsp; [Byrd, Richard, Jorge Nocedal, and Richard Waltz. "Knitro: An Integrated Package for Nonlinear Optimization." Large-scale nonlinear optimization (2006): 35-59.][6]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing the Knitro package that, among other methods, implements the method we intend to implement in Python, internally referred as KNITRO/CG solver.*
 
-\[6\]&nbsp;&nbsp;&nbsp; [Nocedal, Jorge, Figen Öztoprak, and Richard A. Waltz. "An interior point method for nonlinear programming with infeasibility detection capabilities." Optimization Methods and Software 29.4 (2014): 837-854.][6]
+\[7\]&nbsp;&nbsp;&nbsp; [Nocedal, Jorge, Figen Öztoprak, and Richard A. Waltz. "An interior point method for nonlinear programming with infeasibility detection capabilities." Optimization Methods and Software 29.4 (2014): 837-854.][7]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing improvements in order to cope with infeasibility.*
 
-\[7\]&nbsp;&nbsp;&nbsp; [Waltz, R. A., J. L. Morales, J. Nocedal, and D. Orban. "An interior algorithm for nonlinear optimization that combines line search and trust region steps." Mathematical Programming, Vol 107, No. 3, 2006, pp. 391–408.][7]
+\[8\]&nbsp;&nbsp;&nbsp; [Waltz, R. A., J. L. Morales, J. Nocedal, and D. Orban. "An interior algorithm for nonlinear optimization that combines line search and trust region steps." Mathematical Programming, Vol 107, No. 3, 2006, pp. 391–408.][8]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*This paper describe another interior point implementation from Nocedal. This implementation is the one used in KNITRO/DIRECT and also in Matlab interior point method
 ([link](https://www.mathworks.com/help/optim/ug/constrained-nonlinear-optimization-algorithms.html#brnpd5f)). 
@@ -34,7 +38,8 @@ This implementation employs line search method, except when the KKT matrix is si
 [1]: http://ai2-s2-pdfs.s3.amazonaws.com/0c1c/4bbdd7467c5ba1818b2e7a360e768b067d2c.pdf
 [2]: http://www.bioinfo.org.cn/~wangchao/maa/Numerical_Optimization.pdf
 [3]: https://hal.inria.fr/inria-00073794/document
-[4]: https://pdfs.semanticscholar.org/d959/8c935921efb5c4459fd6c55cf501cd578b45.pdf
-[5]: http://www.optimization-online.org/DB_FILE/2005/07/1172.pdf
-[6]: http://users.iems.northwestern.edu/~nocedal/PDFfiles/noztwaltz.pdf
-[7]: https://pdfs.semanticscholar.org/5a80/871bd050485b65ae3ebb437998c6ef17000d.pdf
+[4]: https://pdfs.semanticscholar.org/94b2/29d7fff5c9b2ea6fa7bd217ebb4839e3f0ff.pdf
+[5]: https://pdfs.semanticscholar.org/d959/8c935921efb5c4459fd6c55cf501cd578b45.pdf
+[6]: http://www.optimization-online.org/DB_FILE/2005/07/1172.pdf
+[7]: http://users.iems.northwestern.edu/~nocedal/PDFfiles/noztwaltz.pdf
+[8]: https://pdfs.semanticscholar.org/5a80/871bd050485b65ae3ebb437998c6ef17000d.pdf
