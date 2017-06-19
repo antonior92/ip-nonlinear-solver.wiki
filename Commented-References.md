@@ -23,7 +23,7 @@
 
 \[6\]&nbsp;&nbsp;&nbsp; [Nocedal, Jorge, Figen Öztoprak, and Richard A. Waltz. "An interior point method for nonlinear programming with infeasibility detection capabilities." Optimization Methods and Software 29.4 (2014): 837-854.][6]
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing improvements in the method in order to cope with infeasibility.*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing improvements in order to cope with infeasibility.*
 
 \[7\]&nbsp;&nbsp;&nbsp; [Waltz, R. A., J. L. Morales, J. Nocedal, and D. Orban. "An interior algorithm for nonlinear optimization that combines line search and trust region steps." Mathematical Programming, Vol 107, No. 3, 2006, pp. 391–408.][7]
 
