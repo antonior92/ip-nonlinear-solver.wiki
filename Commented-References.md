@@ -14,7 +14,7 @@
 
 \[4\]&nbsp;&nbsp;&nbsp; [Gould, Nicholas IM, Mary E. Hribar, and Jorge Nocedal. "On the solution of equality constrained quadratic programming problems arising in optimization." SIAM Journal on Scientific Computing 23.4 (2001): 1376-1395.][4]
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing techniques to cope with roundoff errors that results from solving equality-constrained programming (EQP) problems using the projected CG method. The projected CG method is an important substep of the method being implemented and this corrections are important to the behaviour of the interior-point method as a hole. I have written a blog post about the method ([link](https://antonior92.github.io/posts/2017/05/projected-CG/))*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Paper describing techniques to cope with roundoff errors that results from solving equality-constrained programming (EQP) problems using the projected CG method. The projected CG method is an important substep of the method being implemented and this corrections are important to the behaviour of the interior-point method as a hole. I have written a blog post about the method ([link](https://antonior92.github.io/posts/2017/05/projected-CG/)).*
 
 
 \[5\]&nbsp;&nbsp;&nbsp; [Byrd, Richard, Jorge Nocedal, and Richard Waltz. "Knitro: An Integrated Package for Nonlinear Optimization." Large-scale nonlinear optimization (2006): 35-59.][5]
