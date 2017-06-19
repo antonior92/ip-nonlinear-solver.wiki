@@ -12,7 +12,7 @@
 
 \[4\] &nbsp;&nbsp;&nbsp; [Byrd, Richard H., Guanghui Liu, and Jorge Nocedal. "On the local behavior of an interior point method for nonlinear programming." Numerical analysis 1997 (1997): 37-56.][4]
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Describe the local behaviour of the algorithm and gives sufficient conditions to obtain superlunar convergence.*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Describe the local behaviour of the algorithm and gives sufficient conditions to obtain superlinar convergence.*
 
 
 
