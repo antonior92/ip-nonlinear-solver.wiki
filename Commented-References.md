@@ -27,7 +27,7 @@
 
 \[7\]&nbsp;&nbsp;&nbsp; [Waltz, R. A., J. L. Morales, J. Nocedal, and D. Orban. "An interior algorithm for nonlinear optimization that combines line search and trust region steps." Mathematical Programming, Vol 107, No. 3, 2006, pp. 391–408.][7]
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*This paper describe another interior point implementation. This implementation is the one used in KNITRO/DIRECT and also in Matlab interior point method
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*This paper describe another interior point implementation from Nocedal. This implementation is the one used in KNITRO/DIRECT and also in Matlab interior point method
 ([link](https://www.mathworks.com/help/optim/ug/constrained-nonlinear-optimization-algorithms.html#brnpd5f)). 
 This implementation employs line search method, except when the KKT matrix is singular, and in this case it switches to a trust-region step (similar to the one described on previous papers).*
 
