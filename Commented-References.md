@@ -1,6 +1,3 @@
-Commented References
---------------------
-
 \[1\]&nbsp;&nbsp;&nbsp; [Byrd, Richard H., Mary E. Hribar, and Jorge Nocedal. "An interior point algorithm for large-scale nonlinear programming." SIAM Journal on Optimization 9.4 (1999): 877-900.][1]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Main paper describing the method.*
